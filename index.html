@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Brand Clothing</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <h2>Brand Clothing</h2>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#about">عنا</a>
+    <a href="#contact">اتصل بنا</a>
+</nav>
+
+<div class="hero" id="home">اكتشف أحدث الملابس</div>
+
+<!-- ===== السلايدر ===== -->
+<section id="products" class="slider-section">
+
+    <button class="arrow left">‹</button>
+
+    <div class="slider">
+        <div class="slides" id="slides">
+
+            <div class="product" data-price="350">
+                <img src="photo/ترنج رجالي.jpg">
+                <h3>ترنج رجالي</h3>
+                <p>350 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="90">
+                <img src="photo/هودي.jfif">
+                <h3>هودي</h3>
+                <p>90 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="120">
+                <img src="photo/قميص.webp">
+                <h3>قميص </h3>
+                <p>120 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="70">
+                <img src="photo/بنطلون رياضي.webp">
+                <h3>بنطلون رياضي</h3>
+                <p>70 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="90">
+                <img src="photo/بلوفر رجالي شتوي.webp">
+                <h3>بلوفر رجالي شتوي</h3>
+                <p>90 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="170">
+                <img src="photo/بنطلون جينز رجالي.jpg">
+                <h3>بنطلون جينز رجالي</h3>
+                <p>170 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+
+            <div class="product" data-price="150">
+                <img src="photo/بنطلون وايد ليج.jpg">
+                <h3>بنطلون وايد ليج</h3>
+                <p>150 جنيه</p>
+                <button class="add-btn">أضف إلى العربة</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="arrow right">›</button>
+
+</section>
+
+<div class="dots" id="dots"></div>
+
+<!-- ===== عنا ===== -->
+<section id="about" class="section">
+    <h2>من نحن</h2>
+    <p>
+        براند ملابس تأسس عام 1989،
+        نقدم أحدث صيحات الموضة بجودة عالية وأسعار تنافسية
+        مع خبرة طويلة في عالم الأزياء
+    </p>
+</section>
+
+<!-- ===== تواصل معنا ===== -->
+<section id="contact" class="section">
+    <h2>تواصل معنا</h2>
+    <p>📞 01004561691</p>
+    <p>📧 az082790@gmail.com</p>
+    <p>💬 <a href="https://wa.me/201004561691" target="_blank">راسلنا على واتساب</a></p>
+</section>
+
+<footer>
+    <p>© 1989 Brand Clothing - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="main.js"></script>
+<!-- ===== أزرار عائمة ===== -->
+<a href="https://wa.me/201004561691" target="_blank" class="floating-btn whatsapp">
+    💬
+</a>
+
+<a href="tel:01004561691" class="floating-btn call">
+    📞
+</a>
+
+<!-- ===== زر السلة ===== -->
+<div id="cart-icon">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- ===== صندوق السلة ===== -->
+<div id="cart-box">
+    <h3>سلة المشتريات</h3>
+    <ul id="cart-items"></ul>
+
+    <p><strong>الإجمالي: <span id="cart-total">0</span> جنيه</strong></p>
+
+    <button id="show-checkout">اطلب الآن</button>
+
+    <!-- فورم البيانات -->
+    <div id="checkout-form">
+    <input type="text" id="cust-name" placeholder="الاسم">
+    <input type="tel" id="cust-phone" placeholder="رقم الهاتف">
+    <input type="text" id="cust-address" placeholder="العنوان">
+    
+    <button id="add-location-btn" type="button">📤 شارك الموقع</button>
+    <button id="confirm-order" type="button">تأكيد الطلب</button>
+</div>
+
+</div>
+
+<!-- Popup -->
+<div id="popup"></div>
+
+
+</body>
+</html>
